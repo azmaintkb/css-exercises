@@ -1,22 +1,11 @@
-body,
-html {
-  height: 100%;
-  margin: 0;
-}
+@import url('../../../shared/holy-grail-base.css');
 
 .container {
-  text-align: center;
-  height: 100%;
   padding: 16px;
   box-sizing: border-box;
 }
 
 .container div {
-  padding: 15px;
-  font-size: 32px;
-  font-family: Helvetica;
-  font-weight: bold;
-  color: white;
   border-radius: 15px;
 }
 
@@ -36,13 +25,6 @@ html {
 
 .article {
   background-color: #7E1DC3;
-}
-
-.article p {
-  font-size: 18px;
-  font-family: sans-serif;
-  color: white;
-  text-align: left;
 }
 
 .footer {

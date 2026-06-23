@@ -1,24 +1,17 @@
+@import url('../../../../shared/holy-grail-base.css');
+
 * {
   margin: 0;
   padding: 0;
 }
 
 .container {
-  text-align: center;
-}
-
-.container div {
-  padding: 15px;
-  font-size: 32px;
-  font-family: Helvetica;
-  font-weight: bold;
-  color: white;
+  height: auto;
 }
 
 .header {
   background-color: #393f4d;
 }
-
 
 .menu ul,
 .menu li {
@@ -37,7 +30,6 @@
   border-radius: 10px;
 }
 
-
 .sidebar .side-content {
   background-color: white;
   color: black;
@@ -49,7 +41,6 @@
   background-color: #C50208;
 }
 
-
 .nav ul li {
   font-size: 16px;
   text-transform: uppercase;
@@ -57,13 +48,6 @@
 
 .article {
   background-color: #bccbde;
-}
-
-.article p {
-  font-size: 18px;
-  font-family: sans-serif;
-  color: white;
-  text-align: left;
 }
 
 .article .card {
