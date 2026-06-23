@@ -1,0 +1,44 @@
+/* Shared CSS utility classes used across multiple exercises */
+
+/* Flex centering - used in flex exercises, modal, button-hover, pop-up */
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Full viewport centering container */
+.viewport-center {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Common list reset - used in flex headers, grid navs, dropdown */
+.list-unstyled {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Common link reset - used in flex headers, grid layouts */
+.link-unstyled {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Common button reset - used across animation and flex exercises */
+.btn-reset {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Common card styling - used in flex-layout-2, holy-grail-mockup */
+.card-base {
+  border: 1px solid #eee;
+  box-shadow: 2px 4px 16px rgba(0, 0, 0, 0.06);
+  border-radius: 4px;
+}

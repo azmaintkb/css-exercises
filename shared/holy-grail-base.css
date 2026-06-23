@@ -1,0 +1,32 @@
+/* Shared base styles for holy grail layout exercises
+   Used by:
+   - intermediate-html-css/positioning-grid/01-basic-holy-grail
+   - intermediate-html-css/advanced-grid/01-responsive-holy-grail
+   - intermediate-html-css/advanced-grid/02-holy-grail-mockup
+*/
+
+body,
+html {
+  height: 100%;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  height: 100%;
+}
+
+.container div {
+  padding: 15px;
+  font-size: 32px;
+  font-family: Helvetica;
+  font-weight: bold;
+  color: white;
+}
+
+.article p {
+  font-size: 18px;
+  font-family: sans-serif;
+  color: white;
+  text-align: left;
+}
